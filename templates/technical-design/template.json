@@ -1,0 +1,30 @@
+{
+  "id": "technical-design",
+  "name": "Technical Design Document",
+  "description": "Developer-friendly indigo template with emphasized code blocks.",
+  "bestFor": "Technical design docs, RFCs, API specs, integration docs",
+  "tokens": {
+    "accent": "#4f46e5",
+    "accentDark": "#3730a3",
+    "ink": "#1a1c23",
+    "secondary": "#474d5b",
+    "muted": "#6e7585",
+    "rule": "#e3e3ef",
+    "panel": "#f4f4fb",
+    "codeBg": "#f6f6fd",
+    "bodyFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "headingFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "monoFont": "'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace",
+    "baseFontSize": "10.5pt",
+    "h1Size": "20pt",
+    "h2Size": "15pt",
+    "lineHeight": "1.58",
+    "tableHeadBg": "#4f46e5",
+    "tableHeadColor": "#ffffff"
+  },
+  "cover": { "enabled": true, "style": "minimal" },
+  "page": { "size": "Letter", "margins": { "top": 0.7, "right": 0.75, "bottom": 0.7, "left": 0.75 } },
+  "toc": { "enabledByDefault": true },
+  "footer": { "showPageNumbers": true, "showTitle": true },
+  "h1NewPage": false
+}

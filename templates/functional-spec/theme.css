@@ -1,0 +1,19 @@
+/* Functional Spec — Georgia headings on Arial body with an orange accent
+   (mirrors a PwC-style FSD). Headings use the accent; tables and the left cover
+   bar carry the brand color. */
+.tpl-functional-spec h1 {
+  border-bottom-width: 2px;
+  font-weight: 700;
+}
+.tpl-functional-spec h2 {
+  border-left: none;
+  padding-left: 0;
+  color: var(--doc-accent-dark);
+  font-weight: 700;
+}
+.tpl-functional-spec h3 {
+  color: var(--doc-accent-dark);
+}
+.tpl-functional-spec thead th {
+  font-family: var(--doc-body, Arial, sans-serif);
+}

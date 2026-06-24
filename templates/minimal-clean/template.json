@@ -1,0 +1,30 @@
+{
+  "id": "minimal-clean",
+  "name": "Minimal Clean",
+  "description": "Monochrome, generous whitespace, no cover. Lets content speak.",
+  "bestFor": "Memos, one-pagers, notes, anything understated",
+  "tokens": {
+    "accent": "#111827",
+    "accentDark": "#000000",
+    "ink": "#1a1a1a",
+    "secondary": "#4b4b4b",
+    "muted": "#8a8a8a",
+    "rule": "#e6e6e6",
+    "panel": "#f7f7f7",
+    "codeBg": "#f6f6f6",
+    "bodyFont": "-apple-system, 'Helvetica Neue', Arial, sans-serif",
+    "headingFont": "-apple-system, 'Helvetica Neue', Arial, sans-serif",
+    "monoFont": "'SFMono-Regular', Menlo, Consolas, monospace",
+    "baseFontSize": "11pt",
+    "h1Size": "20pt",
+    "h2Size": "14.5pt",
+    "lineHeight": "1.7",
+    "tableHeadBg": "#f0f0f0",
+    "tableHeadColor": "#1a1a1a"
+  },
+  "cover": { "enabled": false, "style": "none" },
+  "page": { "size": "Letter", "margins": { "top": 1.0, "right": 1.0, "bottom": 1.0, "left": 1.0 } },
+  "toc": { "enabledByDefault": false },
+  "footer": { "showPageNumbers": true, "showTitle": false },
+  "h1NewPage": false
+}

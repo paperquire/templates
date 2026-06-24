@@ -1,0 +1,30 @@
+{
+  "id": "brd",
+  "name": "Business Requirements Document",
+  "description": "Structured blue template with a banded cover, ideal for requirements.",
+  "bestFor": "Business requirements, functional specs, scope documents",
+  "tokens": {
+    "accent": "#2563eb",
+    "accentDark": "#1e40af",
+    "ink": "#1b1f27",
+    "secondary": "#4a5160",
+    "muted": "#727a8a",
+    "rule": "#e1e5ec",
+    "panel": "#f3f6fc",
+    "codeBg": "#f5f7fb",
+    "bodyFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "headingFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "monoFont": "'SFMono-Regular', Menlo, Consolas, monospace",
+    "baseFontSize": "11pt",
+    "h1Size": "21pt",
+    "h2Size": "15.5pt",
+    "lineHeight": "1.6",
+    "tableHeadBg": "#2563eb",
+    "tableHeadColor": "#ffffff"
+  },
+  "cover": { "enabled": true, "style": "band" },
+  "page": { "size": "Letter", "margins": { "top": 0.7, "right": 0.75, "bottom": 0.7, "left": 0.75 } },
+  "toc": { "enabledByDefault": true },
+  "footer": { "showPageNumbers": true, "showTitle": true },
+  "h1NewPage": true
+}

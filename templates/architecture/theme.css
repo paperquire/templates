@@ -1,0 +1,13 @@
+/* Architecture Document — uppercase tracked headings; diagrams get a light
+   frame so they read as figures. */
+.tpl-architecture h1,
+.tpl-architecture h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.tpl-architecture .mermaid-diagram {
+  padding: 12px;
+  border: 1px solid var(--doc-rule);
+  border-radius: 8px;
+  background: var(--doc-panel);
+}

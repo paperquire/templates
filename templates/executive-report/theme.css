@@ -1,0 +1,17 @@
+/* Executive Report — elegant serif. Headings use a hairline underline and
+   small-caps section labels rather than heavy bars. */
+.tpl-executive-report h1 {
+  border-bottom-width: 1px;
+  font-weight: 700;
+}
+.tpl-executive-report h2 {
+  border-left: none;
+  padding-left: 0;
+  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--doc-rule);
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+}
+.tpl-executive-report .cover-title {
+  letter-spacing: -0.01em;
+}

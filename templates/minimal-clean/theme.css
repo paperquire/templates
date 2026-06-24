@@ -1,0 +1,26 @@
+/* Minimal Clean — strip ornament. No heading rules/bars, borderless tables
+   with hairline row separators, quiet code blocks. */
+.tpl-minimal-clean h1 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.tpl-minimal-clean h2 {
+  border-left: none;
+  padding-left: 0;
+}
+.tpl-minimal-clean thead th {
+  background: none;
+  color: var(--doc-ink);
+  border: none;
+  border-bottom: 2px solid var(--doc-ink);
+}
+.tpl-minimal-clean td {
+  border: none;
+  border-bottom: 1px solid var(--doc-rule);
+}
+.tpl-minimal-clean tbody tr:nth-child(even) td {
+  background: none;
+}
+.tpl-minimal-clean pre {
+  border: none;
+}

@@ -1,0 +1,11 @@
+/* Project Plan — table-centric. Banded rows are a touch stronger and task-list
+   checkboxes pick up the accent. */
+.tpl-project-plan tbody tr:nth-child(even) td {
+  background: var(--doc-panel);
+}
+.tpl-project-plan li.task-list-item > input[type='checkbox'] {
+  accent-color: var(--doc-accent);
+}
+.tpl-project-plan h2 {
+  border-left-width: 5px;
+}

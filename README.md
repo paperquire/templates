@@ -16,6 +16,7 @@ These ship with PaperQuire out of the box:
 | **Architecture Document** | `architecture` | System design, architecture docs, diagram-heavy specs |
 | **Project Plan** | `project-plan` | Roadmaps, status reports, project plans |
 | **Functional Spec** | `functional-spec` | Integration specs, technical design docs, SOWs |
+| **Technical Design Document** | `technical-design` | Technical design docs, RFCs, API specs |
 | **Minimal Clean** | `minimal-clean` | Memos, one-pagers, notes — no cover, no TOC |
 
 ## Community Templates

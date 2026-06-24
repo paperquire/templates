@@ -1,0 +1,30 @@
+{
+  "id": "architecture",
+  "name": "Architecture Document",
+  "description": "Teal template with a sidebar cover, tuned for diagrams.",
+  "bestFor": "Architecture docs, system design, diagram-heavy specs",
+  "tokens": {
+    "accent": "#0f766e",
+    "accentDark": "#115e59",
+    "ink": "#18211f",
+    "secondary": "#445049",
+    "muted": "#6b7670",
+    "rule": "#dde6e3",
+    "panel": "#eff6f4",
+    "codeBg": "#f3f8f6",
+    "bodyFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "headingFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "monoFont": "'SFMono-Regular', Menlo, Consolas, monospace",
+    "baseFontSize": "11pt",
+    "h1Size": "21pt",
+    "h2Size": "15.5pt",
+    "lineHeight": "1.6",
+    "tableHeadBg": "#0f766e",
+    "tableHeadColor": "#ffffff"
+  },
+  "cover": { "enabled": true, "style": "sidebar" },
+  "page": { "size": "Letter", "margins": { "top": 0.7, "right": 0.8, "bottom": 0.7, "left": 0.8 } },
+  "toc": { "enabledByDefault": true },
+  "footer": { "showPageNumbers": true, "showTitle": true },
+  "h1NewPage": true
+}

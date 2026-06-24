@@ -1,0 +1,15 @@
+/* Technical Design Document — code-forward. Accent rail on code blocks and a
+   monospace flavor for inline code. */
+.tpl-technical-design pre {
+  border-left: 3px solid var(--doc-accent);
+}
+.tpl-technical-design code {
+  color: var(--doc-accent-dark);
+}
+.tpl-technical-design pre code {
+  color: inherit;
+}
+.tpl-technical-design h3 {
+  font-family: var(--doc-mono);
+  font-size: 12pt;
+}

@@ -1,0 +1,30 @@
+{
+  "id": "corporate-branded",
+  "name": "Corporate Branded",
+  "description": "PaperQuire green with a sidebar cover, company name and logo.",
+  "bestFor": "Customer-facing deliverables, branded proposals, reports",
+  "tokens": {
+    "accent": "#2563eb",
+    "accentDark": "#1e3a8a",
+    "ink": "#1a1d22",
+    "secondary": "#4b5159",
+    "muted": "#6b7280",
+    "rule": "#e3e6ea",
+    "panel": "#eefaf7",
+    "codeBg": "#f4faf8",
+    "bodyFont": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+    "headingFont": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+    "monoFont": "'SFMono-Regular', Menlo, Consolas, monospace",
+    "baseFontSize": "11pt",
+    "h1Size": "22pt",
+    "h2Size": "15.5pt",
+    "lineHeight": "1.6",
+    "tableHeadBg": "#2563eb",
+    "tableHeadColor": "#ffffff"
+  },
+  "cover": { "enabled": true, "style": "sidebar" },
+  "page": { "size": "Letter", "margins": { "top": 0.75, "right": 0.8, "bottom": 0.75, "left": 0.8 } },
+  "toc": { "enabledByDefault": true },
+  "footer": { "showPageNumbers": true, "showTitle": true },
+  "h1NewPage": true
+}

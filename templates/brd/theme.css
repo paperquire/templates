@@ -1,0 +1,13 @@
+/* Business Requirements Document — clear hierarchy, emphasized H3 for
+   requirement subsections, slightly tighter tables. */
+.tpl-brd h3 {
+  color: var(--doc-accent-dark);
+}
+.tpl-brd table {
+  font-size: 9.5pt;
+}
+.tpl-brd thead th {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 9pt;
+}

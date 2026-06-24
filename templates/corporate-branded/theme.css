@@ -1,0 +1,11 @@
+/* Corporate Branded — a bold brand look: thick H1 underline and a strong H2
+   accent bar. */
+.tpl-corporate-branded h1 {
+  border-bottom-width: 3px;
+}
+.tpl-corporate-branded h2 {
+  border-left-width: 5px;
+}
+.tpl-corporate-branded .cover-company {
+  color: var(--doc-accent-dark);
+}

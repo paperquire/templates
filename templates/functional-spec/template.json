@@ -1,0 +1,30 @@
+{
+  "id": "functional-spec",
+  "name": "Functional Spec",
+  "description": "Corporate functional/design-spec look: Georgia headings, Arial body, orange accent, A4 with a left accent bar.",
+  "bestFor": "Integration specs, functional/technical design docs, SOWs",
+  "tokens": {
+    "accent": "#DC6900",
+    "accentDark": "#A85100",
+    "ink": "#1a1a1a",
+    "secondary": "#4b4b4b",
+    "muted": "#7a7a7a",
+    "rule": "#e4e4e4",
+    "panel": "#fdf3ea",
+    "codeBg": "#f6f8fa",
+    "bodyFont": "Arial, 'Helvetica Neue', Helvetica, sans-serif",
+    "headingFont": "Georgia, 'Times New Roman', serif",
+    "monoFont": "'SFMono-Regular', Menlo, Consolas, monospace",
+    "baseFontSize": "11pt",
+    "h1Size": "19pt",
+    "h2Size": "13.5pt",
+    "lineHeight": "1.5",
+    "tableHeadBg": "#DC6900",
+    "tableHeadColor": "#ffffff"
+  },
+  "cover": { "enabled": true, "style": "sidebar" },
+  "page": { "size": "A4", "margins": { "top": 1.1, "right": 0.8, "bottom": 1.0, "left": 1.3 } },
+  "toc": { "enabledByDefault": true },
+  "footer": { "showPageNumbers": true, "showTitle": true },
+  "h1NewPage": true
+}

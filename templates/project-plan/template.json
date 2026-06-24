@@ -1,0 +1,30 @@
+{
+  "id": "project-plan",
+  "name": "Project Plan",
+  "description": "Warm amber template with a banded cover and strong tables.",
+  "bestFor": "Project plans, roadmaps, status reports, schedules",
+  "tokens": {
+    "accent": "#ea580c",
+    "accentDark": "#9a3412",
+    "ink": "#1f1b18",
+    "secondary": "#564b44",
+    "muted": "#7c6f66",
+    "rule": "#ece2db",
+    "panel": "#fdf4ee",
+    "codeBg": "#faf4f0",
+    "bodyFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "headingFont": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "monoFont": "'SFMono-Regular', Menlo, Consolas, monospace",
+    "baseFontSize": "11pt",
+    "h1Size": "21pt",
+    "h2Size": "15.5pt",
+    "lineHeight": "1.55",
+    "tableHeadBg": "#ea580c",
+    "tableHeadColor": "#ffffff"
+  },
+  "cover": { "enabled": true, "style": "band" },
+  "page": { "size": "Letter", "margins": { "top": 0.7, "right": 0.75, "bottom": 0.7, "left": 0.75 } },
+  "toc": { "enabledByDefault": true },
+  "footer": { "showPageNumbers": true, "showTitle": true },
+  "h1NewPage": false
+}

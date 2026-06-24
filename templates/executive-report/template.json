@@ -1,0 +1,30 @@
+{
+  "id": "executive-report",
+  "name": "Executive Report",
+  "description": "Refined serif report with a centered cover and contents page.",
+  "bestFor": "Board decks, executive summaries, quarterly reports",
+  "tokens": {
+    "accent": "#1f3a5f",
+    "accentDark": "#142943",
+    "ink": "#1a1d22",
+    "secondary": "#4b5159",
+    "muted": "#737a85",
+    "rule": "#dfe3e8",
+    "panel": "#f3f5f8",
+    "codeBg": "#f5f7fa",
+    "bodyFont": "Georgia, 'Times New Roman', serif",
+    "headingFont": "Georgia, 'Times New Roman', serif",
+    "monoFont": "'SFMono-Regular', Menlo, Consolas, monospace",
+    "baseFontSize": "11pt",
+    "h1Size": "24pt",
+    "h2Size": "16pt",
+    "lineHeight": "1.6",
+    "tableHeadBg": "#1f3a5f",
+    "tableHeadColor": "#ffffff"
+  },
+  "cover": { "enabled": true, "style": "centered" },
+  "page": { "size": "Letter", "margins": { "top": 0.8, "right": 0.9, "bottom": 0.8, "left": 0.9 } },
+  "toc": { "enabledByDefault": true },
+  "footer": { "showPageNumbers": true, "showTitle": true },
+  "h1NewPage": true
+}
